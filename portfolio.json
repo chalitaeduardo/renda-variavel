@@ -1,0 +1,208 @@
+{
+  "positions": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-01-15", "shares": 10, "price": 172.19},
+        {"date": "2023-04-10", "shares": 5, "price": 165.79}
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2021-11-20", "shares": 8, "price": 338.11},
+        {"date": "2023-01-25", "shares": 4, "price": 242.04}
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-06-10", "shares": 20, "price": 112.25},
+        {"date": "2023-08-15", "shares": 10, "price": 130.62}
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc.",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-03-08", "shares": 15, "price": 146.57},
+        {"date": "2023-06-20", "shares": 10, "price": 129.38}
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-10-14", "shares": 12, "price": 121.35},
+        {"date": "2023-02-28", "shares": 8, "price": 232.20},
+        {"date": "2024-01-10", "shares": 5, "price": 547.10}
+      ]
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms Inc.",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-11-04", "shares": 10, "price": 90.79},
+        {"date": "2023-07-18", "shares": 5, "price": 305.51}
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc.",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-05-20", "shares": 15, "price": 229.11},
+        {"date": "2023-03-12", "shares": 10, "price": 172.44}
+      ]
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway B",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2021-09-10", "shares": 20, "price": 279.44}
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-02-14", "shares": 12, "price": 158.36},
+        {"date": "2023-05-10", "shares": 8, "price": 137.87}
+      ]
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2021-07-20", "shares": 10, "price": 172.78},
+        {"date": "2022-09-15", "shares": 5, "price": 163.89}
+      ]
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-04-05", "shares": 10, "price": 221.29}
+      ]
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc.",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-08-22", "shares": 15, "price": 134.01},
+        {"date": "2023-11-10", "shares": 10, "price": 160.48}
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-07-14", "shares": 4, "price": 502.72},
+        {"date": "2023-10-25", "shares": 2, "price": 612.33}
+      ]
+    },
+    {
+      "ticker": "SAP",
+      "name": "SAP SE",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-05-16", "shares": 15, "price": 94.46},
+        {"date": "2023-09-05", "shares": 10, "price": 131.44}
+      ]
+    },
+    {
+      "ticker": "NSRGY",
+      "name": "Nestlé S.A.",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2021-12-10", "shares": 20, "price": 130.22}
+      ]
+    },
+    {
+      "ticker": "LVMHF",
+      "name": "LVMH Moët Hennessy",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-04-20", "shares": 5, "price": 731.50},
+        {"date": "2023-02-15", "shares": 3, "price": 941.30}
+      ]
+    },
+    {
+      "ticker": "SHEL",
+      "name": "Shell PLC",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-01-28", "shares": 30, "price": 52.14},
+        {"date": "2022-10-10", "shares": 20, "price": 58.93}
+      ]
+    },
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-03-18", "shares": 20, "price": 90.89},
+        {"date": "2023-01-30", "shares": 15, "price": 115.80}
+      ]
+    },
+    {
+      "ticker": "TCEHY",
+      "name": "Tencent Holdings",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-05-12", "shares": 25, "price": 35.47}
+      ]
+    },
+    {
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-10-28", "shares": 20, "price": 63.52},
+        {"date": "2023-07-05", "shares": 10, "price": 105.77}
+      ]
+    },
+    {
+      "ticker": "SONY",
+      "name": "Sony Group Corporation",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-02-08", "shares": 15, "price": 103.11}
+      ]
+    },
+    {
+      "ticker": "TTE",
+      "name": "TotalEnergies SE",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-06-15", "shares": 25, "price": 52.28},
+        {"date": "2023-04-28", "shares": 15, "price": 60.11}
+      ]
+    },
+    {
+      "ticker": "NVO",
+      "name": "Novo Nordisk A/S",
+      "currency": "USD",
+      "purchases": [
+        {"date": "2022-09-20", "shares": 15, "price": 97.05},
+        {"date": "2023-05-30", "shares": 10, "price": 168.33},
+        {"date": "2024-02-14", "shares": 5, "price": 126.40}
+      ]
+    }
+  ]
+}
